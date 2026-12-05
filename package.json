@@ -1,0 +1,10 @@
+{
+  "name": "tv-startskjerm",
+  "version": "1.0.0",
+  "description": "Minimal start screen for a Samsung Tizen TV, run as a TizenBrew app module.",
+  "packageType": "app",
+  "appName": "Startskjerm",
+  "appPath": "app/index.html",
+  "keys": ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue"],
+  "license": "MIT"
+}
