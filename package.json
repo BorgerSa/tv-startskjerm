@@ -1,6 +1,6 @@
 {
   "name": "tv-startskjerm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Minimal start screen for a Samsung Tizen TV, run as a TizenBrew app module.",
   "packageType": "app",
   "appName": "Startskjerm",
